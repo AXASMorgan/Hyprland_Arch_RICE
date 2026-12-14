@@ -1,0 +1,11 @@
+[shell.panel]
+transparency_mode = "glass"
+borders = true
+border_color = "outline_variant"
+border_width = 1.0
+
+[bar.default]
+background_opacity = 0.82
+compositor_blur = true
+border = "#482B2E"
+border_width = 1.0

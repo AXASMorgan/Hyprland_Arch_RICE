@@ -1,0 +1,52 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
+    "logo": {
+        "type": "kitty-icat",
+        "source": "/home/axas/.config/fastfetch/avatar.gif",
+        "width": 35,
+        "height": 24,
+        "padding": { "top": 1, "left": 1, "right": 3 }
+    },
+
+    "display": {
+        "separator": " ",
+        "color": {
+            "keys": "white",
+            "title": "magenta"
+        },
+        "key": {
+            "width": 26
+        }
+    },
+
+    "modules": [
+        { "type": "title" },
+        { "type": "separator" },
+
+        { "type": "os",           "key": "├── ☉ İşletim Sistemi:" },
+        { "type": "host",         "key": "├── ☉ Ana Makine:" },
+        { "type": "kernel",       "key": "├── ☉ Çekirdek:" },
+        { "type": "uptime",       "key": "├── ☉ Çalışma Süresi:" },
+        { "type": "packages",     "key": "├── ☉ Paketler:" },
+        { "type": "shell",        "key": "├── ☉ Shell:" },
+        { "type": "display",      "key": "├── ☉ Monitör:" },
+        { "type": "wm",           "key": "├── ☉ Pencere Yönetici:" },
+        { "type": "wmtheme",      "key": "├── ☉ WM Tema:" },
+        { "type": "theme",        "key": "├── ☉ Tema:" },
+        { "type": "icons",        "key": "├── ☉ İkonlar:" },
+        { "type": "cursor",       "key": "├── ☉ Cursor:" },
+        { "type": "terminal",     "key": "├── ☉ Terminal:" },
+        { "type": "terminalfont", "key": "├── ☉ Termfont:" },
+        { "type": "cpu",          "key": "├── ☉ CPU:" },
+        { "type": "gpu",          "key": "├── ☉ GPU:" },
+        { "type": "memory",       "key": "├── ☉ RAM:" },
+        { "type": "swap",         "key": "├── ☉ Swap:" },
+        { "type": "disk",         "key": "├── ☉ Disk:" },
+        { "type": "localip",      "key": "├── ☉ Yerel IP:" },
+        { "type": "locale",       "key": "└── ☉ Dil:" },
+
+        { "type": "break" },
+        { "type": "colors", "symbol": "circle", "paddingLeft": 2 }
+    ]
+}

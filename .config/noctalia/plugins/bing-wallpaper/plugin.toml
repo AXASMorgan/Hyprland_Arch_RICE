@@ -1,0 +1,44 @@
+id = "axas/bingwallpaper"
+name = "Bing Wallpaper"
+version = "1.0.0"
+author = "axas"
+license = "GPL-3.0"
+icon = "image"
+description = "Bing Günün Duvar Kağıdını Noctalia masaüstü ve paneline getiren widget."
+plugin_api = 3
+tags = ["wallpaper", "bar_widget", "panel", "utility"]
+
+# Noctalia durum çubuğu widget'ı (Bar capsule)
+[[entry]]
+type = "bar_widget"
+id = "widget"
+script = "BarWidget.qml"
+name = "Bing Wallpaper Bar Widget"
+description = "Noctalia durum çubuğunda yer alan Bing duvar kağıdı kapsülü."
+
+# Noctalia açılır panel penceresi
+[[entry]]
+type = "panel"
+id = "panel"
+script = "Panel.qml"
+name = "Bing Wallpaper Panel"
+description = "Bing günün görseli önizleme, geçmiş gezinme ve kontrol paneli."
+
+# Yapılandırma ayarları
+[settings.auto_apply]
+type = "bool"
+default = true
+label = "Otomatik Duvar Kağıdı"
+description = "Yeni günün görseli geldiğinde otomatik olarak masaüstüne uygula."
+
+[settings.resolution]
+type = "string"
+default = "UHD"
+label = "Çözünürlük"
+description = "Görsel indirme çözünürlüğü (UHD veya 1920x1080)."
+
+[settings.market]
+type = "string"
+default = "tr-TR"
+label = "Bing Bölgesi / Pazarı"
+description = "Bing görsel ve hikaye bölgesi (tr-TR, en-US, auto vb.)."

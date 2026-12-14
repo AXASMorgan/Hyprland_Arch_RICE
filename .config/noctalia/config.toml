@@ -1,0 +1,14 @@
+[theme]
+mode = "dark"
+source = "custom"
+custom_palette = "AXAS-Red-Gradient"
+
+[bar.default]
+position = "top"
+
+
+# Gradient şablonunu buraya ekliyoruz
+[theme.templates.user.gradient]
+input_path = "~/.config/noctalia/templates/gradient.css"
+output_path = "~/.config/noctalia/generated/gradient.css"
+# post_hook = "pkill -SIGUSR1 uygulama_adi" # İsteğe bağlı: çıktı değişince uygulamayı yenilemek için

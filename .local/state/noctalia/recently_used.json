@@ -1,0 +1,30 @@
+{
+  "Applications": [
+    "/usr/share/applications/epic-games-launcher.desktop",
+    "/usr/share/applications/discord.desktop",
+    "/usr/share/applications/org.kde.kate.desktop",
+    "/usr/share/applications/betterdiscord-installer.desktop",
+    "/home/axas/.local/share/applications/rambox.desktop",
+    "/usr/share/applications/org.kde.akregator.desktop",
+    "/usr/share/applications/org.kde.kdeconnect.app.desktop",
+    "/usr/share/applications/google-chrome.desktop",
+    "/usr/share/applications/virt-manager.desktop",
+    "/usr/share/applications/grub-customizer.desktop",
+    "/usr/share/applications/ai.storyteller.artcraft-launcher.desktop",
+    "/usr/share/applications/org.gnome.DiskUtility.desktop",
+    "/usr/share/applications/zen.desktop",
+    "/usr/share/applications/megasync.desktop",
+    "/usr/share/applications/Waydroid.desktop",
+    "/usr/share/applications/ai.storyteller.craft-anything.desktop",
+    "/usr/share/applications/org.gnome.ColorProfileViewer.desktop",
+    "/home/axas/.local/share/applications/Black Desert.desktop",
+    "/home/axas/.local/share/applications/Thief Simulator 2.desktop",
+    "/home/axas/.local/share/applications/gparted.desktop"
+  ],
+  "Emoji": [
+    "emoji-🌐",
+    "emoji-🏜️",
+    "emoji-⬛",
+    "emoji-🟥"
+  ]
+}

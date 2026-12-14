@@ -1,0 +1,24 @@
+/* Noctalia - AXAS Red Gradient Şablonu */
+
+/* Ana pencere ve arka plan katmanı için gradient */
+window,
+.background {
+    background: linear-gradient(
+        135deg,
+        #aa0000 0%,
+        #aa0000 100%
+    ) !important;
+
+    color: #ffffff !important;
+}
+
+/* Üst bardaki öğelerin okunabilirliğini korumak için */
+#bar,
+#bar .widget {
+color: #ffffff;
+}
+
+/* İsteğe bağlı: Kenarlık ve ayırıcı çizgiler için hafif bir vurgu */
+#bar {
+border-bottom: 1px solid #ffffff;
+}

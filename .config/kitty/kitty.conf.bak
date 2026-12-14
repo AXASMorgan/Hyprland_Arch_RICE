@@ -1,0 +1,134 @@
+
+# ==========================================
+# KITTY - HYPRLAND / ARCH LINUX
+# Tema: Catppuccin Mocha
+# ==========================================
+
+allow_remote_control yes
+
+# Yazi tipi
+font_family      monospace
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+font_size        12.0
+
+# Imlec
+cursor_shape beam
+cursor_beam_thickness 1.8
+cursor_blink_interval 0
+
+# Pencere
+remember_window_size yes
+initial_window_width  110c
+initial_window_height 32c
+window_padding_width 12
+confirm_os_window_close 0
+
+# Saydamlik
+background_opacity 0.50
+dynamic_background_opacity yes
+
+# Sekmeler
+tab_bar_edge top
+tab_bar_style powerline
+tab_powerline_style slanted
+tab_title_template "{index}: {title}"
+active_tab_foreground                   #1e1e2e
+active_tab_background                   #FFF1F2
+inactive_tab_foreground                 #cdd6f4
+inactive_tab_background                 #C76B78
+
+# Kenarlıklar
+active_border_color                     #FF4657
+inactive_border_color                   #40151B
+bell_border_color                       #FF7A86
+
+# Genel renkler
+foreground              #cdd6f4
+background              #990000
+selection_foreground    #1e1e2e
+selection_background    #FFF1F2
+url_color               #89b4fa
+
+# Imlec renkleri
+cursor                  #f5e0dc
+cursor_text_color       #1e1e2e
+
+# Siyah
+color0  #000000
+color8  #333333
+
+# Kirmizi
+color1  #ff0000
+color9  #ff4657
+
+# Yesil
+color2  #00ff00
+color10 #a6e3a1
+
+# Sari
+color3  #f9e2af
+color11 #f9e2af
+
+# Mavi
+color4  #0000ff
+color12 #89b4fa
+
+# Mor
+color5  #cba6f7
+color13 #cba6f7
+
+# Camgobegi
+color6  #94e2d5
+color14 #94e2d5
+
+# Beyaz
+color7  #ffffff
+color15 #a6adc8
+
+# Kaydirma
+scrollback_lines 10000
+wheel_scroll_multiplier 3.0
+
+# Kopyalama / yapistirma
+copy_on_select no
+strip_trailing_spaces smart
+
+# Klavye kisayollari
+map ctrl+shift+c copy_to_clipboard
+map ctrl+shift+v paste_from_clipboard
+map ctrl+shift+t new_tab
+map ctrl+shift+w close_tab
+map ctrl+shift+enter new_window
+map ctrl+plus change_font_size all +1.0
+map ctrl+minus change_font_size all -1.0
+map ctrl+0 change_font_size all 0
+
+# Ekrani ve eski terminal ciktilarini temizle
+map ctrl+l combine : clear_terminal scrollback active : clear_terminal clear active
+
+# Terminali sifirla
+map ctrl+shift+delete clear_terminal reset active
+
+# Kopyala ve yapistir
+map ctrl+shift+c copy_to_clipboard
+map ctrl+shift+v paste_from_clipboard
+
+# Yapilandirmayi yeniden yukle
+map ctrl+shift+f5 load_config_file
+
+
+# Sag tik davranisi
+
+# Metin secimi ve kopyalama
+map ctrl+shift+c copy_to_clipboard
+map ctrl+shift+v paste_from_clipboard
+
+# Terminal islemleri
+map ctrl+shift+n new_os_window
+map ctrl+shift+enter new_window
+map ctrl+shift+f5 load_config_file
+
+# Sag tik context menu
+mouse_map right press ungrabbed launch --type=background /home/axas/.config/kitty/context-menu.sh

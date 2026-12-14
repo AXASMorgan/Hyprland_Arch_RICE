@@ -1,0 +1,202 @@
+config_version = 20
+
+[bar.default]
+background_opacity = 0.0
+border_width = 0.0
+capsule = true
+capsule_border = "primary"
+capsule_border_width = 2.0
+capsule_fill = "surface"
+compositor_blur = false
+end = [
+    "media",
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "settings",
+    "session"
+]
+reserve_space = false
+smart_auto_hide = true
+start = [ "launcher", "wallpaper", "workspaces", "sysmon" ]
+
+[control_center.calendar]
+show_events_card = false
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000001", "desktop-widget-0000000000000002" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 129.75
+    cy = 831.6666259765625
+    output = "HDMI-A-1"
+    placement_height = 900.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "media_player"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 129.75
+    cy = 628.3333129882812
+    output = "HDMI-A-1"
+    placement_height = 900.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@VGA-1", "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 720.0
+    cy = 748.3333129882812
+    output = "HDMI-A-1"
+    placement_height = 900.0
+    placement_width = 1440.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@VGA-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 683.0
+    cy = 586.0
+    output = "VGA-1"
+    placement_height = 768.0
+    placement_width = 1366.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@VGA-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."noctalia/mpvpaper"]
+run_as_systemd = true
+video_directory = "/home/axas/Videolar"
+
+[plugin_settings."nzlov/daily-wallpaper"]
+panel_layer = "overlay"
+
+[plugins]
+enabled = [ "michael-retunzew/hyprland-settings" ]
+
+[shell]
+telemetry_enabled = true
+
+    [shell.launcher]
+    app_grid = true
+    pinned = [
+        "zen",
+        "steam",
+        "waydroid.com.android.vending",
+        "rambox",
+        "discord",
+        "google-chrome",
+        "org.kde.kate",
+        "stacer",
+        "org.gnome.DiskUtility",
+        "org.gnome.baobab",
+        "virt-manager"
+    ]
+
+    [shell.screenshot]
+    directory = "~/Resimler/Screenshots"
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "custom"
+wallpaper_scheme = "m3-content"
+
+[wallpaper.default]
+path = "/home/axas/Resimler/BingWallpaper/20261210-CheshireDeer_ROW9157355390_UHD.jpg"
+
+[wallpaper.last]
+path = "/home/axas/Resimler/BingWallpaper/20261210-CheshireDeer_ROW9157355390_UHD.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/axas/Resimler/BingWallpaper/20261210-CheshireDeer_ROW9157355390_UHD.jpg"
+
+[wallpaper.monitors.VGA-1]
+path = "/home/axas/.local/share/bing-wallpapers/20261018_en-US_OHR.DolbadarnWales_EN-US6620614213.jpg"
+
+[widget.clock]
+capsule_border_width = 0.5
+font_scale = 0.4
+font_weight = 700
+format = ": : {:%d %B} : : {:%H:%M} : : {:%A} : :"
+scale = 2.5
+
+[widget.control-center]
+enabled = false
+
+[widget.media]
+enabled = false
+
+[widget.wallpaper]
+enabled = false
