@@ -1,0 +1,23 @@
+{
+  "accentName": "wallpaper",
+  "backgroundOpacity": "0",
+  "contextMenuOrderScoped": "true",
+  "cornerRadius": "24",
+  "customAccentColor": "#aa0000",
+  "customIconTheme": "Flat-Remix-Red-Light",
+  "iconColorMode": "all",
+  "iconSource": "custom",
+  "language": "tr",
+  "panelOpacity": "0.75",
+  "placesConfig": "{\"order\":[],\"hidden\":[\"recent\",\"starred\",\"MUSIC\",\"VIDEOS\",\"PROJECTS\"],\"overrides\":{}}",
+  "seenUpdateNotes": "0.6.0",
+  "session": "{\"tabs\":[{\"states\":[\"{\\\"back\\\":[\\\"/home/axas\\\",\\\"/home/axas/Şablonlar\\\",\\\"/home/axas\\\",\\\"/home/axas/Projeler\\\",\\\"/home/axas\\\",\\\"/home/axas/Müzik\\\",\\\"/home/axas\\\",\\\"/home/axas/Genel\\\",\\\"/home/axas\\\",\\\"/home/axas/Belgeler\\\",\\\"/home/axas/Belgeler/GitHub\\\",\\\"/home/axas\\\",\\\"/home/axas/Belgeler\\\"],\\\"forward\\\":[],\\\"location\\\":\\\"/home/axas/Belgeler/GitHub\\\",\\\"trail\\\":\\\"/home/axas/Belgeler/GitHub\\\"}\",\"\"],\"split\":false,\"active\":0}],\"current\":0,\"width\":651,\"height\":724,\"maximized\":true,\"sidebar\":false}",
+  "smbDiscovered": "[]",
+  "systemDark": "true",
+  "systemIconTheme": "Adwaita",
+  "themeMode": "auto",
+  "updateCheckedAt": "1798718887132",
+  "wallpaperColors": "{\"background\":\"#141417\",\"dark\":{\"background\":\"#141417\",\"on_primary\":\"#3d0b0b\",\"on_primary_container\":\"#f5e0e0\",\"on_secondary_container\":\"#f0e4db\",\"on_surface\":\"#e6e2dd\",\"on_surface_variant\":\"#c0afaf\",\"outline\":\"#9a8484\",\"outline_variant\":\"#523d3d\",\"primary\":\"#aa0000\",\"primary_container\":\"#721d1d\",\"secondary_container\":\"#5c381f\",\"surface_container\":\"#291919\",\"surface_container_high\":\"#362121\",\"surface_container_highest\":\"#462a2a\",\"surface_container_low\":\"#1d1111\",\"surface_container_lowest\":\"#0d0808\",\"tertiary_container\":\"#4f4722\"},\"light\":{\"background\":\"#fbf9f9\",\"on_primary\":\"#ffffff\",\"on_primary_container\":\"#3e0909\",\"on_secondary_container\":\"#41220b\",\"on_surface\":\"#221b1b\",\"on_surface_variant\":\"#6a4e4e\",\"outline\":\"#896c6c\",\"outline_variant\":\"#cfbebe\",\"primary\":\"#c20000\",\"primary_container\":\"#f1d0d0\",\"secondary_container\":\"#eddbcf\",\"surface_container\":\"#f0eaea\",\"surface_container_high\":\"#e7dfdf\",\"surface_container_highest\":\"#ded3d3\",\"surface_container_low\":\"#f6f3f3\",\"surface_container_lowest\":\"#ffffff\",\"tertiary_container\":\"#ebe8d6\"},\"on_primary\":\"#3d0b0b\",\"on_primary_container\":\"#f5e0e0\",\"on_secondary_container\":\"#f0e4db\",\"on_surface\":\"#e6e2dd\",\"on_surface_variant\":\"#c0afaf\",\"outline\":\"#9a8484\",\"outline_variant\":\"#523d3d\",\"primary\":\"#aa0000\",\"primary_container\":\"#721d1d\",\"secondary_container\":\"#5c381f\",\"surface_container\":\"#291919\",\"surface_container_high\":\"#362121\",\"surface_container_highest\":\"#462a2a\",\"surface_container_low\":\"#1d1111\",\"surface_container_lowest\":\"#0d0808\",\"tertiary_container\":\"#4f4722\"}",
+  "wallpaperPaletteSource": "auto",
+  "wallpaperSources": "[{\"id\":\"gnome-wallpaper\",\"label\":\"GNOME wallpaper\",\"path\":\"/home/axas/.config/loaf/red.png\"}]"
+}
